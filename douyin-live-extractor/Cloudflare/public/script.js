@@ -1108,8 +1108,8 @@ function saveHistory(item) {
     hist = hist.filter(h => h.url !== item.url);
     // Add new to top
     hist.unshift(item);
-    // Limit to 10
-    if (hist.length > 10) hist = hist.slice(0, 10);
+    // Limit to 20
+    if (hist.length > 20) hist = hist.slice(0, 20);
 
     localStorage.setItem('douyin_history', JSON.stringify(hist));
     renderHistory();
